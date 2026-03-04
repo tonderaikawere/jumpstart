@@ -163,8 +163,8 @@ function Hero() {
           </a>
           <p>SCROLL</p>
         </div>
-        <img src="/images/yellow.png" alt="image" className="top" />
-        <img src="/images/red.png" alt="image" className="bottom" />
+        <img src="/images/yellow.png" alt="" className="top" />
+        <img src="/images/red.png" alt="" className="bottom" />
       </div>
     </Wrapper>
   );

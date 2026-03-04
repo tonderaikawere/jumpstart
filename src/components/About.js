@@ -315,13 +315,13 @@ function About() {
               <img
                 src="/images/white.png"
                 className="yellow-img"
-                alt="image"
+                alt=""
               />
             </div>
           </div>
           <div className="right">
             <div className="red cards">
-              <img src="/images/about-top.png" alt="image" />
+              <img src="/images/about-top.png" alt="" />
               <h5 className="red-h5">For Kids</h5>
               <p className="red-p">
                 Our 6- session in-school programme for 9-18 year olds is a fun,
@@ -376,7 +376,7 @@ function About() {
 
           <div className="right">
             <div className="img">
-              <img src="/images/about-bottom.png" alt="image" />
+              <img src="/images/about-bottom.png" alt="" />
             </div>
           </div>
         </div>
